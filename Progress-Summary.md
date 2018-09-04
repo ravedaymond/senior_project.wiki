@@ -29,7 +29,7 @@ _Active weeks will be marked as "Current" and tasks listed for that week are exp
 - [x] Selected Development Environment
 	- _One of the more important decisions. Determine the environment prior to semester start so that work can begin the first week._
 - [x] Primary Game Loop Design
-	- _Documenbt and explain primary game loop for the action that will take place. Start draft document detailing gameplay mechanics, player controls, etc._
+	- _Document and explain primary game loop for the action that will take place. Start draft document detailing game-play mechanics, player controls, etc._
 
 **Summary**
 
