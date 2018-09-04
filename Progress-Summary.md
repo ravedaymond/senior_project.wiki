@@ -6,10 +6,10 @@ _Active weeks will be marked as_ `<| Current Week` _and tasks listed for that we
 
 ***
 ### Week 2 Update - 09.10.2018 `<| Current Week`
-**Tasks**
+**Planned Tasks**
 - [x] Player Movement
 	- _Begin movement for a player character using mouse and keyboard before transferring control to a gamepad._
-- [ ] Controller Support
+- [x] Controller Support
 	- _Allow support for players to be able to control their characters via gamepad/controller. This is the way the game is intended to be played._
 
 **Added Tasks**
@@ -20,7 +20,7 @@ _Active weeks will be marked as_ `<| Current Week` _and tasks listed for that we
 
 **Summary**
 
-[Tasks currently in progress...]
+[Week currently in progress...]
 
 ***
 ### Week 1 Update - 09.03.2018
