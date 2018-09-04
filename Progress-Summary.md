@@ -18,9 +18,6 @@ _Active weeks will be marked as "Current" and tasks listed for that week are exp
 - [ ] Finalize Primary Game Loop document and create GitHub Wiki article.
 	- _Finalize documentation for the Primary Game Loop for advisor approval and tracking of any planned changes/updates._
 
-**Removed Tasks**
- - _N/A_
-
 **Summary**
 
 [Tasks currently in progress...]
@@ -33,12 +30,6 @@ _Active weeks will be marked as "Current" and tasks listed for that week are exp
 	- _One of the more important decisions. Determine the environment prior to semester start so that work can begin the first week._
 - [x] Primary Game Loop Design
 	- _Documenbt and explain primary game loop for the action that will take place. Start draft document detailing gameplay mechanics, player controls, etc._
-
-**Added Tasks**
-- _N/A_
-	
-**Removed Tasks**
-- _N/A_
 
 **Summary**
 
