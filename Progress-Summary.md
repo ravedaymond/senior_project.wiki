@@ -22,6 +22,7 @@ _Active weeks will be marked as "Current" and tasks listed for that week are exp
  - _N/A_
 
 **Summary**
+
 [Tasks currently in progress...]
 
 ***
@@ -40,6 +41,7 @@ _Active weeks will be marked as "Current" and tasks listed for that week are exp
 - _N/A_
 
 **Summary**
+
 Work done prior to and for the first week was invested in designing the primary game loop and selecting a development environment.
 
 Chosen development environment is the Game Maker Studio 2 engine created by [YoYoGames](http://www.yoyogames.com/). The reason for this choice is due to past experience with this engine as well as the investment to work in a language that is less familiar but not completely foreign in structure.
