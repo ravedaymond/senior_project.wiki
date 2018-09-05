@@ -1,2 +1,2 @@
 ***
-All work is Copyright (C) Dave Raymond 2018
+Copyright (C) Dave Raymond 2018
