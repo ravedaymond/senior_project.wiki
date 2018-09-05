@@ -3,8 +3,6 @@ _This is a live document that will be continually updated to reflect weekly prog
 
 _Active weeks will be marked as_ `<| Current Week` _and tasks listed for that week are expected to be completed by the listed update date._
 ***
-
-***
 ### Week 2 Update - 09.10.2018 `<| Current Week`
 **Planned Tasks**
 - [x] Player Movement
@@ -15,6 +13,8 @@ _Active weeks will be marked as_ `<| Current Week` _and tasks listed for that we
 **Added Tasks**
 - [ ] "Stage" Creation
 	- _Creation of the setting and general story arc for the game. This includes goals for the player._
+- [x] GitHub Wiki Creation
+	- _Create initial Wiki for document storage and reference._
 - [ ] Finalize Primary Game Loop document and create GitHub Wiki article.
 	- _Finalize documentation for the Primary Game Loop for advisor approval and tracking of any planned changes/updates._
 
