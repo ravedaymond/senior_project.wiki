@@ -34,7 +34,7 @@ Thank you for visiting the Wiki for my senior project! The goal is provide acces
 <br/><br/></details>
 <details>
 	<summary>Where can I expect to play this game?</summary><br/>
-	My hope is to be able to package this project and have it available on my personal website come the end of the Fall 2018 semester. You can view my website here (currently under reconstruction), <a href="pixelblue.io">PixelBlue.io</a>, and please, pardon the mess! It's reconstruction is currently low on the priority list for me.
+	My hope is to be able to package this project and have it available on my personal website come the end of the Fall 2018 semester. You can view my website here (currently under reconstruction), <a href="http://pixelblue.io">PixelBlue.io</a>, and please, pardon the mess! It's reconstruction is currently low on the priority list for me.
 <br/><br/></details>
 
 ## Project Documentation
