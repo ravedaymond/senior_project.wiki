@@ -38,5 +38,3 @@ Work done prior to and for the first week was invested in designing the primary 
 Chosen development environment is the Game Maker Studio 2 engine created by [YoYoGames](http://www.yoyogames.com/). The reason for this choice is due to past experience with this engine as well as the investment to work in a language that is less familiar but not completely foreign in structure.
 
 As for the primary game loop, design has been drafted however that draft has not been digitized or formatted. Work for the next week may add a task to improve documentation.
-***
-All work is Copyright (C) Dave Raymond 2018
