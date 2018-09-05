@@ -1,6 +1,6 @@
 [< Home](https://github.com/ravedaymond/Senior-Project/wiki)
 # Progress Summary - SP Fall 2018
-_This is a live document that will be continually updated to reflect weekly progress on my Senior Project course for the Fall 2018 semester at Plymouth State University._
+This is a live document that will be continually updated to reflect weekly progress on my Senior Project course for the Fall 2018 semester at Plymouth State University.
 
 _Active weeks will be marked as_ `<| Current Week` _and tasks listed for that week are expected to be completed by the listed update date._
 
