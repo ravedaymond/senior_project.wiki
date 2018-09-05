@@ -3,7 +3,7 @@
 _This is a live document that will be continually updated to reflect weekly progress on my Senior Project course for the Fall 2018 semester at Plymouth State University._
 
 _Active weeks will be marked as_ `<| Current Week` _and tasks listed for that week are expected to be completed by the listed update date._
-***
+
 ## Week 2 Update - 09.10.2018 `<| Current Week`
 **Planned Tasks**
 - [x] Player Movement
@@ -23,9 +23,7 @@ _Active weeks will be marked as_ `<| Current Week` _and tasks listed for that we
 
 `Week currently in progress. Summary will be completed at the end of the current week.`
 
-***
-### Week 1 Update - 09.03.2018
-
+## Week 1 Update - 09.03.2018
 **Planned Tasks**
 - [x] Selected Development Environment
 	- _One of the more important decisions. Determine the environment prior to semester start so that work can begin the first week._
