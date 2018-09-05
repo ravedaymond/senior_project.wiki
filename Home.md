@@ -38,7 +38,7 @@ Thank you for visiting the Wiki for my senior project! The goal is provide acces
 <br/><br/></details>
 
 ## Project Documentation
-- ~~[Game Loop Design]()~~
-	- _Document discussing the primary game loop for the project._
+- ~~[Stage Design Document]()~~
+	- _Document discussing the setting, player goals, and primary game loop for the project._
 - [Progress Summary](https://github.com/ravedaymond/Senior-Project/wiki/Progress-Summary)
 	- _Live document that will be continually updated to reflect weekly project progress._
