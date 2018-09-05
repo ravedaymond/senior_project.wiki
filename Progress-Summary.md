@@ -4,7 +4,7 @@ _This is a live document that will be continually updated to reflect weekly prog
 
 _Active weeks will be marked as_ `<| Current Week` _and tasks listed for that week are expected to be completed by the listed update date._
 ***
-### Week 2 Update - 09.10.2018 `<| Current Week`
+## Week 2 Update - 09.10.2018 `<| Current Week`
 **Planned Tasks**
 - [x] Player Movement
 	- _Begin movement for a player character using mouse and keyboard before transferring control to a gamepad._
