@@ -20,7 +20,7 @@ _Active weeks will be marked as_ `<| Current Week` _and tasks listed for that we
 
 **Summary**
 
-[Week currently in progress...]
+`Week currently in progress. Summary will be completed at the end of the current week.`
 
 ***
 ### Week 1 Update - 09.03.2018
