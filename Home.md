@@ -1,5 +1,5 @@
 # PSU Robot Rampage: BS IT Edition
-Thank you for visiting the Wiki for my Senior Project! The goal is provide access to requested documentation by my Senior Project Advisor as well as any other information that may assist players of the game once it is in a testing state.
+Thank you for visiting the Wiki for my senior project! The goal is provide access to requested documentation by my Senior Project Advisor as well as any other information that may assist players of the game once it is in a testing state.
 
 ## Quick Links
 - ~~[Player Controls]()~~
