@@ -11,16 +11,16 @@ _Tasks listed for a given week are expected to be completed by the update date, 
 	- _Allow support for players to be able to control their characters via gamepad/controller. This is the way the game is intended to be played._
 
 **Added Tasks**
-- [ ] "Stage" Creation
+- [x] "Stage" Creation
 	- _Creation of the setting and general story arc for the game. This includes goals for the player._
 - [x] GitHub Wiki Creation
 	- _Create initial Wiki for document storage and reference._
-- [ ] Finalize Primary Game Loop document and create GitHub Wiki article.
+- [x] Finalize Primary Game Loop document and create GitHub Wiki article.
 	- _Finalize documentation for the Primary Game Loop for advisor approval and tracking of any planned changes/updates._
 
 **Summary**
 
-`Week currently in progress. Summary will be completed at the end of the current week.`
+`Week currently in progress. Summary will be completed on this weeks listed update date.`
 
 ## Week 1 Update - 09.03.2018
 **Planned Tasks**
