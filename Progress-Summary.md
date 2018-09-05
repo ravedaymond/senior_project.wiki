@@ -3,7 +3,6 @@
 This is a live document that will be continually updated to reflect weekly progress on my Senior Project course for the Fall 2018 semester at Plymouth State University.
 
 _Tasks listed for a given week are expected to be completed by the update date, listed next to that respective weeks heading._
-
 ## Week 2 Update - 09.10.2018 `<| Current Week`
 **Planned Tasks**
 - [x] Player Movement
