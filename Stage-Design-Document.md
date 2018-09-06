@@ -5,7 +5,7 @@ Here you can find the thought process and design of the setting, player goals, a
 ## Setting
 Robots from outer space have appeared in orbit around Earth. They are constructing their own planet out of other planets parts -  and apparently Plymouth State University is a perfect fit for the last space they need to fill! Luckily the CS & IT department is on the job. Together, with the help of their trusty administrator, these four heroes will bravely face the robot swarm and return the campus to it's rightful place on Earth.
 
-The setting for this project will be based on the main campus of Plymouth State University located in Plymouth, NH - but in space! For a better idea of the portion of campus covered, please view the map and legend below.
+The setting for this project will be based on the main campus of Plymouth State University located in Plymouth, NH - but in space! To find which portion of campus will be covered, please view the map and legend below.
 
 ![Main Campus Map](https://raw.githubusercontent.com/ravedaymond/Senior-Project/develop/wiki-resources/main_campus_map.png)
 
