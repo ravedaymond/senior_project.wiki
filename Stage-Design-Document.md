@@ -15,4 +15,16 @@ Play as one of four unique characters and repel the robot plague - or team up wi
 Defeat the final boss to free the campus of the robot invaders tyranny! Be aware that some students were trapped on campus as well. Make sure to rescue them from their captors and prevent them from being integrated into the robot swarm!
 
 ## Primary Game Loop
-`Section in progress...`
+For those who are not familiar, a game loop is what a player will be consecutively doing. Whether this be tapping gems in a game like Bejeweled or shooting baddies in a First Person Shooter, the game loop is what actions will be repeated by the player and will most likely bring the feeling of satisfaction as well.
+
+For the primary loop that I will be implementing, the primary loop will be eliminating waves of enemies and finally, the end boss. Thus, you can list the loop as the following:
+
+1. Player sees baddie
+2. Player eliminates baddie
+3. Player sees another baddie
+4. Player eliminates baddie
+5. Player survives wave
+6. Next wave starts
+7. Go back to 1.
+
+There will be secondary loops as well as complimenting gameplay to the primary loop. However, this is a general concept for what will be the most repeated task in the game.
