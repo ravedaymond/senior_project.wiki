@@ -38,7 +38,9 @@ Thank you for visiting the Wiki for my senior project! The goal is provide acces
 <br/><br/></details>
 
 ## Project Documentation
-- [Stage Design Document](https://github.com/ravedaymond/Senior-Project/wiki/Stage-Design-Document)
-	- _Document discussing the setting, player goals, and primary game loop for the project._
 - [Progress Summary](https://github.com/ravedaymond/Senior-Project/wiki/Progress-Summary)
 	- _Live document that will be continually updated to reflect weekly project progress._
+- [Stage Design Document](https://github.com/ravedaymond/Senior-Project/wiki/Stage-Design-Document)
+	- _Document discussing the setting, player goals, and primary game loop for the project._
+- [Project Proposal](https://github.com/ravedaymond/Senior-Project/wiki/Project-Proposal)
+	- _Copy of the initial project proposal for CS 4760, Senior Project, at Plymouth State University._
