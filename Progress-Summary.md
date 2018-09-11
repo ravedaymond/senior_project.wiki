@@ -3,7 +3,23 @@
 This is a live document that will be continually updated to reflect weekly progress on my Senior Project course for the Fall 2018 semester at Plymouth State University.
 
 _Tasks listed for a given week are expected to be completed by the update date, listed next to that respective weeks heading._
-## Week 2 Update - 09.10.2018 `<| Current Week`
+## Week 3 Update - 09.17.2018 `<| Current Week`
+**Planned Tasks**
+- [x] First Character Design
+
+**Added Tasks**
+- [ ] Stage Design
+- [x] First Enemy Design
+
+**Removed Tasks**
+- Fleshing out of Permanent Assets
+	- _Removed as this should be a mid-end project task/milestone. Focus right now should be on the system, not the assets._
+
+**Summary**
+
+`Week currently in progress. Summary will be completed on this weeks listed update date.`
+
+## Week 2 Update - 09.10.2018 
 **Planned Tasks**
 - [x] Player Movement
 	- _Begin movement for a player character using mouse and keyboard before transferring control to a gamepad._
@@ -20,7 +36,9 @@ _Tasks listed for a given week are expected to be completed by the update date, 
 
 **Summary**
 
-`Week currently in progress. Summary will be completed on this weeks listed update date.`
+Work started with getting the player to be able to move using a gamepad or controller as this is the intended way for a player object to be controlled. There were some issues with this as for joysticks, there is a 'deadzone' that needs to be set before it can be used correctly. Every gamepad normally has a small floating value for the movement of the joysticks and never sits completely still. Once this issue was resolved by setting a deadzone for the input, everything worked as it should.
+
+The rest of the week work was done working on initial documentation for the project. This live document was created and updated with previous week information. Documentation for other requested designs was also done and placed on the GitHub Wiki for this projects repository.
 
 ## Week 1 Update - 09.03.2018
 **Planned Tasks**
