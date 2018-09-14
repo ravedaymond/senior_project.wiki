@@ -6,10 +6,13 @@ _Tasks listed for a given week are expected to be completed by the update date, 
 ## Week 3 Update - 09.17.2018 `<| Current Week`
 **Planned Tasks**
 - [x] First Character Design
+	- _General design of the first character. Most likely a template to create other characters off of._
 
 **Added Tasks**
-- [ ] Stage Design
+- [x] Level Design
+	- _Planned layout for the primary level. General placement of objects and expected events listed on design._
 - [x] First Enemy Design
+	- _General design of the first enemy. Most likely a template to create other enemies off of._
 
 **Removed Tasks**
 - Fleshing out of Permanent Assets
@@ -38,7 +41,7 @@ _Tasks listed for a given week are expected to be completed by the update date, 
 
 Work started with getting the player to be able to move using a gamepad or controller as this is the intended way for a player object to be controlled. There were some issues with this as for joysticks, there is a 'deadzone' that needs to be set before it can be used correctly. Every gamepad normally has a small floating value for the movement of the joysticks and never sits completely still. Once this issue was resolved by setting a deadzone for the input, everything worked as it should.
 
-The rest of the week work was done working on initial documentation for the project. This live document was created and updated with previous week information. Documentation for other requested designs was also done and placed on the GitHub Wiki for this projects repository.
+For the rest of the week, work was done working on initial documentation for the project. This live document was created and updated with previous week information. Documentation for other requested designs was also done and placed on the GitHub Wiki for this projects repository.
 
 ## Week 1 Update - 09.03.2018
 **Planned Tasks**
