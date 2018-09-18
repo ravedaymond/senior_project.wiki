@@ -12,7 +12,7 @@ _Tasks listed for a given week are expected to be completed by the update date, 
 
 **Added Tasks**
 - [x] Destructable Collision Objects
-	- _Creation and implementation of destructable collision object model (eg. box, bench, lightpost, etc.)._
+	- _Creation and implementation of destructable collision object model (eg. box, bench, lightpost, etc)._
 
 **Removed Tasks**
 - Goal / Story Design First Draft
