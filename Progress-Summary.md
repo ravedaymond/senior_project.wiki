@@ -13,6 +13,8 @@ _Tasks listed for a given week are expected to be completed by the update date, 
 **Added Tasks**
 - [x] Destructable Collision Objects
 	- _Creation and implementation of destructable collision object model (eg. box, bench, lightpost, etc)._
+- [ ] Create official wiki documentation for enemy and character designs.
+	- _Get designs off sketchpads or out of notebooks and into a digital format for the wiki._
 
 **Removed Tasks**
 - Goal / Story Design First Draft
