@@ -5,14 +5,18 @@ This is a live document that will be continually updated to reflect weekly progr
 _Tasks listed for a given week are expected to be completed by the update date, listed next to that respective weeks heading._
 ## Week 4 Update - 09.24.2018 `<| Current Week`
 **Planned Tasks**
-- [ ] General Interface (Debugging Primarily)
+- [x] General Interface (Debugging Primarily)
+	- _Debugging interface for testing game controls and viewing variable changes._
 - [ ] First Enemy Implementation
+	- _Working basic enemy ai. Player tracking within specified range._
 
 **Added Tasks**
+- [x] Destructable Collision Objects
+	- _Creation and implementation of destructable collision object model (eg. box, bench, lightpost, etc.)._
 
 **Removed Tasks**
 - Goal / Story Design First Draft
-	- _This task was removed as it was settled during Week 2._
+	- _This task was removed as it was settled during Week 2 in the [Stage Design Document](https://github.com/ravedaymond/Senior-Project/wiki/Stage-Design-Document)._
 
 **Summary**
 
