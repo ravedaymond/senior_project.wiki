@@ -12,7 +12,7 @@ _Tasks listed for a given week are expected to be completed by the update date, 
 
 **Removed Tasks**
 - Goal / Story Design First Draft
-	- _This task was removed as it was settled during Week 2 in the [Stage Design Document](https://github.com/ravedaymond/Senior-Project/wiki/Stage-Design-Document)._
+	- _This task was removed as it was settled during Week 2._
 
 **Summary**
 
