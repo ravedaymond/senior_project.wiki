@@ -3,16 +3,33 @@
 This is a live document that will be continually updated to reflect weekly progress on my Senior Project course for the Fall 2018 semester at Plymouth State University.
 
 _Tasks listed for a given week are expected to be completed by the update date, listed next to that respective weeks heading._
-## Week 3 Update - 09.17.2018 `<| Current Week`
+## Week 4 Update - 09.24.2018 `<| Current Week`
+**Planned Tasks**
+- [ ] General Interface (Debugging Primarily)
+- [ ] First Enemy Implementation
+
+**Added Tasks**
+
+**Removed Tasks**
+- Goal / Story Design First Draft
+	- _This task was removed as it was settled during Week 2 in the [Stage Design Document](https://github.com/ravedaymond/Senior-Project/wiki/Stage-Design-Document)._
+
+**Summary**
+
+`Week currently in progress. Summary will be completed on this weeks listed update date.`
+
+## Week 3 Update - 09.17.2018 
 **Planned Tasks**
 - [x] First Character Design
 	- _General design of the first character. Most likely a template to create other characters off of._
+	- _Documentation for characters will be found in the [Character Design Document](https://github.com/ravedaymond/Senior-Project/wiki/Characters)._
 
 **Added Tasks**
 - [x] Level Design
 	- _Planned layout for the primary level. General placement of objects and expected events listed on design._
 - [x] First Enemy Design
 	- _General design of the first enemy. Most likely a template to create other enemies off of._
+	- _Documentation for enemies will be found in the [Enemy Design Document](https://github.com/ravedaymond/Senior-Project/wiki/Enemies)._
 
 **Removed Tasks**
 - Fleshing out of Permanent Assets
@@ -20,7 +37,13 @@ _Tasks listed for a given week are expected to be completed by the update date, 
 
 **Summary**
 
-`Week currently in progress. Summary will be completed on this weeks listed update date.`
+This week work was a bit slower than the last. Now that the primary loop is being worked on, I've been taking more time making sure that any code written will be able to be functioning with new additions added to the system. This means most of the primary game control is done in its own unique object, seperated from the hierarchy of other objects that are interactable within the game. 
+
+Asset creation was way too early on the task list, so that was removed. But work to create said assets has begun. The difficulty is animating and giving life to the characters and assets. I've had to look up a bit about color theory to make sure that objects are easy to be read apart when using similar colors.
+
+The design for enemies has been created and is a general template/shap idea for others to be created and expanded off of. If I have time, I'd like to make a few variants as well as a stretch goal, but that's again - something to look at much later down the road.
+
+Level design for the main campus area has begun, but is just a general sketch and placement concept at this point. I'd like to hold off expanding the room size of the game (currently in a smaller testing size) until the primary loop is working as intended. That way I'll be able to focus solely on the level management. Food for thought: depending on the size of the room and the number of entities that will be active at one point, I may need to look into "chunking" the level into different parts, and have the engine only render or chunks that have active entities in them. That task is going to take some research.
 
 ## Week 2 Update - 09.10.2018 
 **Planned Tasks**
@@ -32,10 +55,13 @@ _Tasks listed for a given week are expected to be completed by the update date, 
 **Added Tasks**
 - [x] "Stage" Creation
 	- _Creation of the setting and general story arc for the game. This includes goals for the player._
+	- _Documentation for the "Stage" will be found in the [Stage Design Document](https://github.com/ravedaymond/Senior-Project/wiki/Stage-Design-Document)._
 - [x] GitHub Wiki Creation
 	- _Create initial Wiki for document storage and reference._
+	- _The wiki homepage can be found here. [The wiki homepage can be found here](https://github.com/ravedaymond/Senior-Project/wiki)._
 - [x] Finalize Primary Game Loop document and create GitHub Wiki article.
 	- _Finalize documentation for the Primary Game Loop for advisor approval and tracking of any planned changes/updates._
+	- _Documentation for the primary game loop will be found in the [Stage Design Document](https://github.com/ravedaymond/Senior-Project/wiki/Stage-Design-Document)._
 
 **Summary**
 
