@@ -3,11 +3,32 @@
 This is a live document that will be continually updated to reflect weekly progress on my Senior Project course for the Fall 2018 semester at Plymouth State University.
 
 _Tasks listed for a given week are expected to be completed by the update date, listed next to that respective weeks heading._
-## Week 4 Update - 09.24.2018 `<| Current Week`
+## Week 5 Update - 10.02.2018 `<| Current Week`
+**Added Tasks**
+- [ ] Targeting and Tracking Enemy AI
+	- _Allow the enemy object to target the player and follow them on screen. This AI concept will be used in combination with custom AI for each enemy._
+- [ ] Crawler AI
+	- _Unique AI for the Crawler enemy._
+- [ ] Flyer AI
+	- _Unique AI for the Flyer enemy._
+- [ ] Third enemy type design
+	- _Begin design and possible implementation of a third enemy type for the player._
+
+**Removed Tasks**
+- Tutorial Level Design
+	- _This task was removed as the tutorial level design will be considered much later in the project, or will be a portion of the already designed level._
+- First Level Design
+	- _This task was removed as it was settled during Week 2 in the [Stage Design Document](https://github.com/ravedaymond/Senior-Project/wiki/Stage-Design-Document)._
+
+**Summary**
+
+`Week currently in progress. Summary will be completed on this weeks listed update date.`
+
+## Week 4 Update - 09.24.2018
 **Planned Tasks**
 - [x] General Interface (Debugging Primarily)
 	- _Debugging interface for testing game controls and viewing variable changes._
-- [ ] First Enemy Implementation
+- [x] First Enemy Implementation
 	- _Working basic enemy ai. Player tracking within specified range._
 
 **Added Tasks**
@@ -22,7 +43,11 @@ _Tasks listed for a given week are expected to be completed by the update date, 
 
 **Summary**
 
-`Week currently in progress. Summary will be completed on this weeks listed update date.`
+Work this week was primarily done in testing of collision objects and destructables. A large amount of work was done on art assets that have yet to make their way into the project. The reason for this is that the system is more important at this stage than the art as assets can be overlain over prototype, or programmer, art assets after the fact and the system will continue to work the same. 
+
+The first enemy was implemented into the game and is read as an enemy object. However, it doesn't have any form of artificial intelligience at this point other than being able to tell if the player is within a specified range.
+
+Finally, documentation work on the Character and Enemy wiki pages is underway, but not complete as of yet. This task will be finished along with the next weeks work.
 
 ## Week 3 Update - 09.17.2018 
 **Planned Tasks**
