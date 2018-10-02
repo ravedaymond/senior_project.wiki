@@ -3,15 +3,21 @@
 This is a live document that will be continually updated to reflect weekly progress on my Senior Project course for the Fall 2018 semester at Plymouth State University.
 
 _Tasks listed for a given week are expected to be completed by the update date, listed next to that respective weeks heading._
-## Week 5 Update - 10.02.2018 `<| Current Week`
+## Week 6 Update - 10.09.2018 `<| Current Week`
+
+**Summary**
+
+`Week currently in progress. Summary will be completed on this weeks listed update date.`
+
+## Week 5 Update - 10.02.2018 
 **Added Tasks**
-- [ ] Targeting and Tracking Enemy AI
+- [x] Targeting and Tracking Enemy AI
 	- _Allow the enemy object to target the player and follow them on screen. This AI concept will be used in combination with custom AI for each enemy._
-- [ ] Crawler AI
-	- _Unique AI for the Crawler enemy._
-- [ ] Flyer AI
-	- _Unique AI for the Flyer enemy._
-- [ ] Third enemy type design
+- [ ] Crawler AI Design
+	- _Unique AI for the Crawler enemy. Will be documented on the [Enemy Design Document](https://github.com/ravedaymond/Senior-Project/wiki/Enemies)._
+- [ ] Flyer AI Design
+	- _Unique AI for the Flyer enemy. Will be documented on the [Enemy Design Document](https://github.com/ravedaymond/Senior-Project/wiki/Enemies)._
+- [x] Third enemy type design
 	- _Begin design and possible implementation of a third enemy type for the player._
 
 **Removed Tasks**
@@ -22,7 +28,14 @@ _Tasks listed for a given week are expected to be completed by the update date, 
 
 **Summary**
 
-`Week currently in progress. Summary will be completed on this weeks listed update date.`
+Work done towards this weeks goals was a mix between front and backend. The enemy AI system has been implemented, and is working with just a few found bugs so far. There could possibly be more, but I haven't been able to find any. However, I feel I can fix this bug easily enough - I just didn't have time to do so this past week. I'll be adding it to the [Issue Board] on the [projects repository](https://github.com/ravedaymond/Senior-Project/).
+
+The rest of the work was done adding in graphics as requested by the project advisor.
+
+Multiplayer was tested and worked. However, the system needs to support the adding/removing and disconnecting of input sources before I feel comfortable running more tests using multiple players.
+
+I've been continually updating what is going into the documentation pages on the wiki, and as such have not finished any of the pages quite yet. I may take some time out of the tasks this coming week to work on documentation, as long as I will not fall behind working on the system.
+
 
 ## Week 4 Update - 09.24.2018
 **Planned Tasks**
