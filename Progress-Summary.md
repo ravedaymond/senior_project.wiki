@@ -3,7 +3,8 @@
 This is a live document that will be continually updated to reflect weekly progress on my Senior Project course for the Fall 2018 semester at Plymouth State University.
 
 _Tasks listed for a given week are expected to be completed by the update date, listed next to that respective weeks heading._
-## Week 8 Update - 10.23.2018 - SEMESTER HALF POINT `<| Current Week`
+## Week 8 Update - 10.23.2018 `<| Current Week`
+### SEMESTER HALF POINT
 **Added Tasks**
 - [ ] Complete all previously planned documentation.
 	- _Along with completion, ensure that already completed documentation is up to date._
@@ -31,7 +32,7 @@ _Tasks listed for a given week are expected to be completed by the update date, 
 	- _Design already completed previously._
 **Summary**
 
-`Week currently in progress. Summary will be completed on this weeks listed update date.`
+
 
 ## Week 6 Update - 10.09.2018 
 **Added Tasks**
